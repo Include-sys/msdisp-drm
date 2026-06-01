@@ -1,0 +1,29 @@
+# Kernel module build artifacts
+*.ko
+*.o
+*.o.*
+*.mod
+*.mod.c
+*.mod.o
+*.lst
+*.s
+*.a
+.*.cmd
+*.symvers
+Module.symvers
+modules.order
+modules.builtin*
+.tmp_versions/
+.cache.mk
+
+# Editor / OS noise
+*~
+.*.sw[op]
+.DS_Store
+
+# Agent scratch / local notes — never publish
+.claude/
+memory/
+*.bak
+*.orig
+*.working-bak
